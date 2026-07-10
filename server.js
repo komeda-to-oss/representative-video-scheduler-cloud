@@ -15,7 +15,7 @@ const BUNDLED_MEDIA_DIR = path.join(PUBLIC_DIR, "seed-media");
 const SEED_MEDIA_DIR = fs.existsSync(BUNDLED_MEDIA_DIR)
   ? BUNDLED_MEDIA_DIR
   : path.join(ROOT, "..", "render-deploy-work", "media");
-const PASSCODE = process.env.APP_PASSCODE || "SNova0101";
+const PASSCODE = process.env.APP_PASSCODE || "set-app-passcode";
 const SESSION_SECRET = process.env.SESSION_SECRET || crypto.randomBytes(32).toString("hex");
 const MAX_UPLOAD_BYTES = 100 * 1024 * 1024;
 const CLOUDINARY = parseCloudinaryUrl(process.env.CLOUDINARY_URL || "");
