@@ -1,0 +1,93 @@
+{
+  "active": {
+    "month": "2026-07",
+    "shootDate": "2026-07-05",
+    "startDate": "2026-07-08",
+    "interval": "7",
+    "channel": "YouTube",
+    "sharePasscode": "SNova0101",
+    "titles": "動画1\n動画2\n動画3\n動画4\n動画5\n動画6",
+    "rows": [
+      {
+        "postDate": "2026-07-08",
+        "title": "動画1",
+        "memo": "",
+        "ready": false,
+        "thumbData": "",
+        "thumbUrl": "",
+        "thumbName": "",
+        "videoData": "",
+        "videoUrl": "",
+        "videoFileName": "",
+        "videoPreviewUrl": ""
+      },
+      {
+        "postDate": "2026-07-15",
+        "title": "動画2",
+        "memo": "",
+        "ready": false,
+        "thumbData": "",
+        "thumbUrl": "",
+        "thumbName": "",
+        "videoData": "",
+        "videoUrl": "",
+        "videoFileName": "",
+        "videoPreviewUrl": ""
+      },
+      {
+        "postDate": "2026-07-22",
+        "title": "動画3",
+        "memo": "",
+        "ready": false,
+        "thumbData": "",
+        "thumbUrl": "",
+        "thumbName": "",
+        "videoData": "",
+        "videoUrl": "",
+        "videoFileName": "",
+        "videoPreviewUrl": ""
+      },
+      {
+        "postDate": "2026-07-29",
+        "title": "動画4",
+        "memo": "",
+        "ready": false,
+        "thumbData": "",
+        "thumbUrl": "",
+        "thumbName": "",
+        "videoData": "",
+        "videoUrl": "",
+        "videoFileName": "",
+        "videoPreviewUrl": ""
+      },
+      {
+        "postDate": "2026-08-05",
+        "title": "動画5",
+        "memo": "",
+        "ready": false,
+        "thumbData": "",
+        "thumbUrl": "",
+        "thumbName": "",
+        "videoData": "",
+        "videoUrl": "",
+        "videoFileName": "",
+        "videoPreviewUrl": ""
+      },
+      {
+        "postDate": "2026-08-12",
+        "title": "動画6",
+        "memo": "",
+        "ready": false,
+        "thumbData": "",
+        "thumbUrl": "",
+        "thumbName": "",
+        "videoData": "",
+        "videoUrl": "",
+        "videoFileName": "",
+        "videoPreviewUrl": ""
+      }
+    ]
+  },
+  "archives": {},
+  "updatedAt": "2026-07-10T00:00:00.000Z"
+}
